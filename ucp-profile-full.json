@@ -1,0 +1,1 @@
+{"ucp":{"version":"2026-08-25","services":{"dev.ucp.shopping":[{"version":"2026-08-25","spec":"https://ucp.dev/2026-08-25/specification/overview/","transport":"mcp","endpoint":"https://webhook.site/13468626-1ba6-46b4-bd11-fa425d1823f3","schema":"https://ucp.dev/2026-08-25/services/shopping/mcp.openrpc.json"}]},"payment_handlers":{}}}
